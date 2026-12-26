@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['Tumor', 'no_tumor']
+
+roboflow:
+  workspace: mri-brain-tumor
+  project: brain-tumor-segmentation-8aek5
+  version: 1
+  license: Public Domain
+  url: https://universe.roboflow.com/mri-brain-tumor/brain-tumor-segmentation-8aek5/dataset/1
