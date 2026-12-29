@@ -2,6 +2,7 @@ pytorch_basics/data
 .ipynb_checkpoints/
 pytorch_basics/runs
 
-Computer-vision/segmentation/brain-tumor-yolov11/train
-Computer-vision/segmentation/brain-tumor-yolov11/valid
-Computer-vision/segmentation/brain-tumor-yolov11/test
+Computer-vision/segmentation/brain-tumor-yolo/train
+Computer-vision/segmentation/brain-tumor-yolo/valid
+Computer-vision/segmentation/brain-tumor-yolo/test
+Computer-vision/segmentation/brain-tumor-yolo/runs
